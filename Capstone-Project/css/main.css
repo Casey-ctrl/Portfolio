@@ -1,0 +1,100 @@
+/* FONT INITIALISATION */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap');
+/* RESET STYLES */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+
+  overflow-x: hidden;
+  font-family: "Syne", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+pre {
+  white-space: pre-wrap;       /* Forces text wrapping inside code blocks */
+  word-wrap: break-word;       /* Breaks long words if they hit the edge */
+  max-width: 100%;             /* Ensures it never exceeds its parent column */
+  overflow-x: auto;            /* Adds a subtle horizontal scrollbar just in case */
+}
+/* MAIN CSS */
+.code-snippet{
+  /* background:#0f172a; */
+  background: whitesmoke;
+  padding-top: 60px;
+  border-radius: 20px;
+  font-family: "Fira Code", monospace;
+  text-align: left;
+  font-size: 1rem;
+  height: 80vh;
+  font-weight: 500;
+  line-height: 1.5;
+  box-shadow: 3px 6px 8px;
+}
+
+/* syntax colors */
+
+.purple{
+  color:#a855f7;
+}
+
+.orange{
+  color:#f97316;
+}
+
+.black{
+  color: #111;
+}
+.blue {
+   color: #1E90FF;
+}
+.List-box {
+  border: 2px solid black;
+}
+.sect {
+  border: 2px ridge;
+  border-radius: 5px;
+}
+.footer {
+  border: 2px solid white;
+  background-color: whitesmoke;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+  .code-snippet {
+    height: 500px;
+    margin-top: 30px;
+  }
+}
+@media (max-width: 480px) {
+  .code-snippet {
+    height: 400px;
+    margin-top: 30px;
+  }
+  .code-snippet code {
+    text-align: center;
+  }
+  .footer {
+    padding: 0;
+    margin: 0;
+  }
+}
