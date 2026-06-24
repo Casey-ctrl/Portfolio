@@ -22,7 +22,7 @@
           <svg class="bi me-2" width="40" height="32" aria-hidden="true">
             <use xlink:href="#bootstrap"></use>
           </svg>
-          <span class="fs-4 fw-semibold">Print("Casey")</span>
+          <span class="fs-4 fw-semibold">Echo("Casey")</span>
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#caseyNavbar" aria-controls="caseyNavbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -32,10 +32,10 @@
         <div class="collapse navbar-collapse justify-content-end" id="caseyNavbar">
           <ul class="navbar-nav align-items-center">
             <li class="nav-item">
-              <a href="#" class="nav-link text-black fw-semibold" aria-current="page">Home</a>
+              <a href="./index.html" class="nav-link text-black fw-semibold" aria-current="page">Home</a>
             </li>
             <li class="nav-item">
-              <a href="#" class="nav-link text-black fw-semibold">Projects</a>
+              <a href="./project.html" class="nav-link text-black fw-semibold">Projects</a>
             </li>
             <li class="nav-item">
               <a href="./contact.html" class="nav-link text-black fw-semibold">Contact</a>
@@ -58,78 +58,122 @@
   </nav>
     </section>
     <!-- MAIN SECTION -->
-    <section class="container-fluid">
-      <div
-        class="row d-flex justify-content-around align-items-center g-10 mt-5"
-      >
-        <div class="col-md-5 lh-3">
-          <h2 class="display-4 fw-semibold">Hi, I'm Casey</h2>
-          <p class="fs-5 text-justify lh-base">
-            I’m a passionate Front-End Web Developer who enjoys turning ideas
-            into clean, responsive, and interactive web experiences. with a
-            strong foundation in modern web technologies, I strive to write
-            efficient, maintainable code while continuously improving my skills
-            and exploring new tools in the evolving world of web development..
-          </p>
-          <button class="btn btn-outline-primary px-4 py-3">
-            Download Resume
-            <img
-              src="./assets/svgs/arrow-down.svg"
-              alt="Download Resume"
-              class="img-fluid d-inline-block"
-            />
-          </button>
-        </div>
-        <pre class="code-snippet col-md-5 col-sm-12">
-        <code>
-        <span class="purple">const</span> <span class="black">Casey</span> = {
-        <span class="orange">role</span>: <span class="purple">'Front-End Developer'</span>,
-        <span class="orange">skills</span>: [
-        <span class="purple">'HTML'</span>, <span class="purple">'CSS'</span>, <span class="purple">'JavaScript'</span>, <span class="purple">'PHP'</span>
-        <span class="purple">'Bootstrap Css'</span>, <span class="purple">'Tailwind'</span>, <span class="purple">'GSAP'</span>
-        ],
-        <span class="orange">consistent: <span class="purple">true,</span></span>
-        <span class="orange">analytical: <span class="purple">true,</span></span>
-        <span class="orange">tools:<span class="purple">['Git','GitHub','Netlify']</span></span>
-        };
+    <section class="container-fluid px-4 py-5">
+  <div class="row d-flex justify-content-around align-items-center mt-lg-5 g-5">
+    
+    <div class="col-12 col-md-5">
+      <h2 class="display-4 fw-semibold mb-3 text-dark">Hi, I'm Casey</h2>
+      <p class="fs-5 lh-base text-secondary mb-4 text-dark">
+        I’m a passionate Front-End Web Developer who enjoys turning ideas
+        into clean, responsive, and interactive web experiences. With a
+        strong foundation in modern web technologies, I strive to write
+        efficient, maintainable code while continuously improving my skills
+        and exploring new tools in the evolving world of web development.
+      </p>
+      <button class="btn btn-info text-white px-4 py-3 d-inline-flex align-items-center gap-2">
+        Download Resume
+        <img
+          src="./assets/svgs/arrow-down.svg"
+          alt="Download"
+          style="width: 18px; height: 18px; background-color: white; border-radius: 50%; padding: 2px;"
+        />
+      </button>
+    </div>
 
-        <span class="blue">sayHello</span>(); 
-        <span class="purple">return <br>       "Thanks for visiting my portfolio🎶";</span>
-            </code>
-            </pre>
+    <div class="col-12 col-md-6 col-lg-5">
+      <div class="bg-dark text-light rounded-3 shadow font-monospace p-4" style="font-size: 0.875rem; line-height: 1.6;">
+        
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">1</span>
+          <span><span class="text-info">const</span> <span class="text-warning">Casey</span> = {</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">2</span>
+          <span class="ps-3"><span class="text-white-50">role</span>: <span class="text-success">'Front-End Developer'</span>,</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">3</span>
+          <span class="ps-3"><span class="text-white-50">skills</span>: [</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">4</span>
+          <span class="ps-4 text-success text-break">'HTML', 'CSS', 'JavaScript', 'PHP', 'Bootstrap', 'Tailwind', 'GSAP'</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">5</span>
+          <span class="ps-3">],</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">6</span>
+          <span class="ps-3"><span class="text-white-50">consistent</span>: <span class="text-info">true</span>,</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">7</span>
+          <span class="ps-3"><span class="text-white-50">analytical</span>: <span class="text-info">true</span>,</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">8</span>
+          <span class="ps-3"><span class="text-white-50">tools</span>: [<span class="text-success">'Git'</span>, <span class="text-success">'GitHub'</span>, <span class="text-success">'Netlify'</span>, <span class="text-success">'VS Code'</span>, <span class="text-success">'Vite'</span>]</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-3">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">9</span>
+          <span>};</span>
+        </div>
+
+        <div class="d-flex align-items-start mb-1">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">10</span>
+          <span><span class="text-warning">sayHello</span>();</span>
+        </div>
+
+        <div class="d-flex align-items-start">
+          <span class="text-secondary me-3 user-select-none" style="width: 20px;">11</span>
+          <span><span class="text-info">return</span> <span class="text-success text-break">"Thanks for visiting my portfolio🎶"</span>;</span>
+        </div>
+
       </div>
-    </section>
+    </div>
+
+  </div>
+</section>
     <!-- FOOTER -->
     <section class="footer container-fluid mt-5 py-4 text-center">
-      <p class="fw-semibold">© 2026 Print("Casey")</p>
+      <p class="fw-semibold fs-5">© 2026 Echo("Casey")</p>
       <div class="d-flex justify-content-center gap-3">
         <a href="#"
           ><img
             src="./assets/svgs/github.svg"
             alt="GitHub"
             class="img-fluid mx-2"
-            width="30"
+            width="20"
         /></a>
         <a href="#"
           ><img
             src="./assets/svgs/linkedin.svg"
             alt="LinkedIn"
             class="img-fluid mx-2"
-            width="30"
+            width="20"
         /></a>
         <a href="#"
           ><img
             src="./assets/svgs/discord.svg"
             alt="Discord"
             class="img-fluid mx-2"
-            width="30"
+            width="20"
         /></a>
         <a href="#"
           ><img
             src="./assets/svgs/reddit.svg"
             alt="Reddit"
             class="img-fluid mx-2"
-            width="30"
+            width="20"
         /></a>
       </div>
     </section>
